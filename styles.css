@@ -1,0 +1,114 @@
+/*Introdução ao CSS
+O CSS precisa seguir uma regra, um seletor/identificador HTML
+seguida de uma chave () mais uma propriedade e um valor.
+Sintaxe:
+seletores {
+    propriedade: valor;
+    outra-propriedade: outro-valor;
+}
+componentes da sintaxe:
+Seletor: indica qual elemento HTML será estilizado.
+Propriedade: Atributo que deseja alterar, como cor, tamanho, etc.
+Bloco de declaração {} : delimitar as regras de estilo para o seletor.
+Vlor: É a definição para a propriedade.
+*/
+
+/* Corpo da página */
+body {
+    background-color: lightgrey;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: #148a95;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Título principal */
+h1 {
+    color: rgb(19, 89, 96);
+    font-size: 50px;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2 {
+    color: rgb(127, 200, 133);
+    font-size: 35px;
+    text-align: center;
+}
+
+/* Parágrafos */
+p {
+    color: black;
+    font-size: 18px;
+    text-align: center;
+}
+
+
+/* Imagem centralizada */
+img {
+    display: block;
+    margin: 10px auto;
+    width: 300px;
+    height: auto;
+}
+
+/* Links */
+.link {
+    color: rgb(31, 81, 99);
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Listas */
+ul, ol {
+    width: 50%;
+    margin: 0 auto;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Tabela */
+table {
+    border: 1px solid #148a95;
+    border-collapse: collapse;
+    width: 60%;
+    margin: 20px auto;
+    text-align: center;
+    background-color: white;
+}
+
+/* Cabeçalho da tabela */
+th {
+    border: 1px solid #148a95;
+    padding: 10px;
+    background-color: #bde6ea;
+}
+
+/* Células */
+td {
+    border: 1px solid #189dac;
+    padding: 10px;
+}
+
+/* Rodapé da tabela */
+tfoot {
+    font-weight: bold;
+    background-color: #e0f7fa;
+}

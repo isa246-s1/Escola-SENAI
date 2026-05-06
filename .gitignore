@@ -1,0 +1,42 @@
+# Ignorar arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Build / dependências locais
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Saída de compilação e bundlers
+dist/
+build/
+coverage/
+
+# Arquivos gerados por ferramentas e caches
+*.log
+*.tmp
+*.temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Arquivos de configuração de ambiente local
+.env
+.env.*
+
+# Arquivos de backup
+*~
+*.swp
+*.swo
+
+# Outros arquivos gerados
+.sass-cache/
+.cache/
+
+# HTML/CSS/JS estáticos: normalmente não versionar
+.idea/
+*.iml
